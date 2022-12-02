@@ -1,24 +1,19 @@
 ## Functions
-* # [getPlayerID(player)](getPlayerID)
-* # [getWeaponID(weapon)](getWeaponID)
+* ### [getPlayerID(player)](getPlayerID)
+* ### [getWeaponID(weapon)](getWeaponID)
 
+* ### [addPlayerToTracker(playerID)](addPlayerToTracker)
+* ### [addPlayerWeaponToTracker(playerID, weaponID)](addPlayerWeaponToTracker)
+* ### [addPlayerWeaponAttributeToTracker(playerID, weaponID)](addPlayerWeaponAttributeToTracker)
 
-* [addPlayerToTracker(playerID)](addPlayerToTracker)
-* [addPlayerWeaponToTracker(playerID, weaponID)](addPlayerWeaponToTracker)
-* [addPlayerWeaponAttributeToTracker(playerID, weaponID)](addPlayerWeaponAttributeToTracker)
+* ### [setPlayerWeaponAttribute(playerID, weaponID, attribID, attribVal)](setPlayerWeaponAttribute)
+* ### [resetPlayerAttributes(playerID)](resetPlayerAttributes)
 
+* ### [getPlayerAttributes(playerID)](getPlayerAttributes)
+* ### [getPlayerWeaponAttributes(playerID, weaponID)](getPlayerWeaponAttributes)
+* ### [getPlayerWeaponAttribute(playerID, weaponID, attribID)](getPlayerWeaponAttribute)
 
-* [setPlayerWeaponAttribute(playerID, weaponID, attribID, attribVal)](setPlayerWeaponAttribute)
-* [resetPlayerAttributes(playerID)](resetPlayerAttributes)
-
-
-* [getPlayerAttributes(playerID)](getPlayerAttributes)
-* [getPlayerWeaponAttributes(playerID, weaponID)](getPlayerWeaponAttributes)
-* [getPlayerWeaponAttribute(playerID, weaponID, attribID)](getPlayerWeaponAttribute)
-
-
-* [applyPlayerAttributes(player)](applyPlayerAttributes)
-* [removeAllAttributes(player)](removeAllAttributes)
-
+* ### [applyPlayerAttributes(player)](applyPlayerAttributes)
+* ### [removeAllAttributes(player)](removeAllAttributes)
 ## Variables:
-* vitems_default_RemoveAttribsOnDeath
+* ### vitems_default_RemoveAttribsOnDeath
