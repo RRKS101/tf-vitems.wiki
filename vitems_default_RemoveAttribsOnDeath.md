@@ -1,0 +1,4 @@
+A boolean value that is intended for the end-user to change. This flag affects whether attributes given to a player will be removed when they die, it is a unique, per-player flag with this variable being the default and it _can_ change at runtime arbitrarily, but its effects will only be applied to newly added players into `playerTracker`, not existing players and therefore must be changed manually. 
+
+Per player copy initialized by [`addPlayerToTracker`](addPlayerToTracker)
+Used in internal function [`OnGameEvent_player_death`](https://github.com/RRKS101/tf-vitems/blob/5c771dc8d601d3f5d826f27aed8e31800edca718/vitems.nut#L176-L189) to determine whether a user should have all attributes removed
