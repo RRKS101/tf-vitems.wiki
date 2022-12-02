@@ -1,4 +1,5 @@
 ## Welcome to the tf-vitems documentation!
+We Hope It Helps!
 
 ## Functions
 * ### [getPlayerID(player)](getPlayerID)
