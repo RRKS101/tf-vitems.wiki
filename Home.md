@@ -1,4 +1,4 @@
-Welcome to the tf-vitems wiki!
+### Welcome to the tf-vitems wiki!
 
 ## Functions
 * getPlayerID(player)
