@@ -16,4 +16,4 @@
 * ### [applyPlayerAttributes(player)](applyPlayerAttributes)
 * ### [removeAllAttributes(player)](removeAllAttributes)
 ## Variables:
-* ### vitems_default_RemoveAttribsOnDeath
+* ### [vitems_default_RemoveAttribsOnDeath](vitems_default_RemoveAttribsOnDeath)
