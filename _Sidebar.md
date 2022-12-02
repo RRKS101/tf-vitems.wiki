@@ -1,6 +1,6 @@
 ## Functions
 * #### [getPlayerID(player)](getPlayerID)
-* ### [getWeaponID(weapon)](getWeaponID)
+* #### [getWeaponID(weapon)](getWeaponID)
 
 * #### [addPlayerToTracker(playerID)](addPlayerToTracker)
 * #### [addPlayerWeaponToTracker(playerID, weaponID)](addPlayerWeaponToTracker)
