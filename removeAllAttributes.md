@@ -2,7 +2,7 @@ This function is intended to be used by the end-user. This function does have ba
 
 This function takes a player reference/instance and will remove all attributes added to the player based on the player's entry in the `playerTracker` table. This function should be called to remove all attributes. A general single-remove function is yet to be added however it does have a high priority for addition to the library. 
 
-There is a considerable amount of similar code between this function and `applyPlayerAttributes` however this version uses `entity.RemoveAttribute()` and calls `resetPlayerAttributes` upon its completion, it might be possible to extract this common code however for now it is fine. 
+There is a considerable amount of similar code between this function and `applyPlayerAttributes` however this version uses [`entity.RemoveAttribute()`](https://developer.valvesoftware.com/wiki/List_of_TF2_Script_Functions#:~:text=to%20the%20entity-,RemoveAttribute,-void%20RemoveAttribute(string) and calls [`resetPlayerAttributes`](resetPlayerAttributes) upon its completion, it might be possible to extract this common code however for now it is fine. 
 
 ### Implementation
 ```Squirrel
