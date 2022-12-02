@@ -5,7 +5,10 @@ No check is currently performed to check if the player is already registered, it
 
 ### Implementation
 ```Squirrel
-playerTracker[playerID] <- {};
-playerTracker[playerID][playerID] <- {}
-playerTracker[playerID]["RemoveAttribsOnDeath"] <- vitems_default_RemoveAttribsOnDeath;
+function addPlayerToTracker(playerID)
+{
+    playerTracker[playerID] <- {};
+    playerTracker[playerID][playerID] <- {}
+    playerTracker[playerID]["RemoveAttribsOnDeath"] <- vitems_default_RemoveAttribsOnDeath;
+}
 ```
