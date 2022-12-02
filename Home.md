@@ -2,9 +2,9 @@
 
 ## Functions
 * ### [getPlayerID(player)](getPlayerID)
-  + Alias To GetScriptId() and is used for ID's for entities.
+  + Alias To [`GetScriptId`](https://developer.valvesoftware.com/wiki/List_of_TF2_Script_Functions#:~:text=the%20root%20parent-,GetScriptId,-string%20GetScriptId()) and is used for ID's for entities.
 * ### [getWeaponID(weapon)](getWeaponID)
-  + Alias To GetScriptId() and is used for ID's for entities.
+  + Alias To [`GetScriptId`](https://developer.valvesoftware.com/wiki/List_of_TF2_Script_Functions#:~:text=the%20root%20parent-,GetScriptId,-string%20GetScriptId()) and is used for ID's for entities.
 
 * ### [addPlayerToTracker(playerID)](addPlayerToTracker)
   + Adds a player to the `playerTracker` table. Should not _ever_ need to be called by library users.
