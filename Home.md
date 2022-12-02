@@ -2,22 +2,31 @@
 
 ## Functions
 * ### [getPlayerID(player)](getPlayerID)
-  + Alias To GetScriptId() and is used for ID's for entities
+  + Alias To GetScriptId() and is used for ID's for entities.
 * ### [getWeaponID(weapon)](getWeaponID)
-  + Alias To GetScriptId() and is used for ID's for entities
+  + Alias To GetScriptId() and is used for ID's for entities.
 
 * ### [addPlayerToTracker(playerID)](addPlayerToTracker)
+  + Adds a player to the `playerTracker` table. Should not _ever_ need to be called by library users.
 * ### [addPlayerWeaponToTracker(playerID, weaponID)](addPlayerWeaponToTracker)
+  + Adds a weapon to the `playerTracker[playerID]` table. Should not _ever_ need to be called by library users. 
 * ### [addPlayerWeaponAttributeToTracker(playerID, weaponID)](addPlayerWeaponAttributeToTracker)
+  + Adds a attribute to the `playerTracker[playerID][weaponID]` table. Should not _ever_ need to be called by library users. 
 
 * ### [setPlayerWeaponAttribute(playerID, weaponID, attribID, attribVal)](setPlayerWeaponAttribute)
+  + Sets an attribute in `playerTracker[playerID][weaponID][attribID]` to `attribVal`.
 * ### [resetPlayerAttributes(playerID)](resetPlayerAttributes)
+  + Empties all attribute tables for `playerTracker[playerID]`.
 
 * ### [getPlayerAttributes(playerID)](getPlayerAttributes)
+  + Returns a reference to `playerTracker[playerID]`
 * ### [getPlayerWeaponAttributes(playerID, weaponID)](getPlayerWeaponAttributes)
+  + Returns a reference to `playerTracker[playerID][weaponID]`
 * ### [getPlayerWeaponAttribute(playerID, weaponID, attribID)](getPlayerWeaponAttribute)
+  + Returns the value at `playerTracker[playerID][weaponID][attribID]`
 
 * ### [applyPlayerAttributes(player)](applyPlayerAttributes)
+  + Applies the current attributes in `playerTracker[getPlayerID(player)]` to provided `player` reference/instance
 * ### [removeAllAttributes(player)](removeAllAttributes)
 ## Variables:
 * ### vitems_default_RemoveAttribsOnDeath
