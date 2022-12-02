@@ -1,7 +1,7 @@
 ### Welcome to the tf-vitems wiki!
 
 ## Functions
-* getPlayerID(player)
+* [getPlayerID(player)](getPlayerID)
 * getWeaponID(weapon)
 * addPlayerToTracker(playerID)
 * addPlayerWeaponToTracker(playerID, weaponID)
