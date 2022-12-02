@@ -2,7 +2,9 @@
 
 ## Functions
 * ### [getPlayerID(player)](getPlayerID)
+  + Alias To GetScriptId() and is used for ID's for entities
 * ### [getWeaponID(weapon)](getWeaponID)
+  + Alias To GetScriptId() and is used for ID's for entities
 
 * ### [addPlayerToTracker(playerID)](addPlayerToTracker)
 * ### [addPlayerWeaponToTracker(playerID, weaponID)](addPlayerWeaponToTracker)
