@@ -30,5 +30,5 @@
 * ### [removeAllAttributes(player)](removeAllAttributes)
   + Removes all current attributes in `playerTracker[getPlayerID(player)]` and applies the changes to the provided `player` reference/instance
 ## Variables:
-* ### vitems_default_RemoveAttribsOnDeath
+* ### [vitems_default_RemoveAttribsOnDeath](vitems_default_RemoveAttribsOnDeath)
   + A boolean value that, when `true` will remove all attributes given to a player when they die. Default `false`
