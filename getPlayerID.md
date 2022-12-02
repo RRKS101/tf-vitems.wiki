@@ -1,4 +1,3 @@
-# getPlayerID
 The Function Get Player ID Is An Alias To entity.GetScriptId();
 And as such only exists in order to improve code clarity
 
