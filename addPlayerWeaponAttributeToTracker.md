@@ -2,10 +2,12 @@ This function is called automatically if an operation involving the `playerID`, 
 
 This function will create a new attribute under the `weaponID` table present in the `playerID` table which is present in the `playerTracker` table. This new attribute will have a key of the `attribID` and a value of `attribVal`
 
-### Implementation 
+### Implementation
+```Squirrel 
 function addPlayerWeaponAttributeToTracker(playerID, weaponID, attribID, attribVal)
 {
     if(!(playerID in playerTracker)) addPlayerToTracker(playerID);
     if(!(weaponID in playerTracker[playerID])) addPlayerWeaponToTracker(playerID, weaponID);
     playerTracker[playerID][weaponID][attribID] <- attribVal;
 }
+```
