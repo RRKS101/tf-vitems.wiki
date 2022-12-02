@@ -2,20 +2,25 @@
 
 ## Functions
 * [getPlayerID(player)](getPlayerID)
-* getWeaponID(weapon)
-* addPlayerToTracker(playerID)
-* addPlayerWeaponToTracker(playerID, weaponID)
-* addPlayerWeaponAttributeToTracker(playerID, weaponID)
+* [getWeaponID(weapon)](getWeaponID)
 
-* setPlayerWeaponAttribute(playerID, weaponID, attribID, attribVal)
-* resetPlayerAttributes(playerID)
 
-* getPlayerAttributes(playerID)
-* getPlayerWeaponAttributes(playerID, weaponID)
-* getPlayerWeaponAttribute(playerID, weaponID, attribID)
+* [addPlayerToTracker(playerID)](addPlayerToTracker)
+* [addPlayerWeaponToTracker(playerID, weaponID)](addPlayerWeaponToTracker)
+* [addPlayerWeaponAttributeToTracker(playerID, weaponID)](addPlayerWeaponAttributeToTracker)
 
-* applyPlayerAttributes(player)
-* removeAllAttributes(player)
+
+* [setPlayerWeaponAttribute(playerID, weaponID, attribID, attribVal)](setPlayerWeaponAttribute)
+* [resetPlayerAttributes(playerID)](resetPlayerAttributes)
+
+
+* [getPlayerAttributes(playerID)](getPlayerAttributes)
+* [getPlayerWeaponAttributes(playerID, weaponID)](getPlayerWeaponAttributes)
+* [getPlayerWeaponAttribute(playerID, weaponID, attribID)](getPlayerWeaponAttribute)
+
+
+* [applyPlayerAttributes(player)](applyPlayerAttributes)
+* [removeAllAttributes(player)](removeAllAttributes)
 
 ## Variables:
 * vitems_default_RemoveAttribsOnDeath
