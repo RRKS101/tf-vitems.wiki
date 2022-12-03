@@ -9,6 +9,7 @@ function addPlayerToTracker(playerID)
 {
     playerTracker[playerID] <- {};
     playerTracker[playerID][playerID] <- {}
-    playerTracker[playerID]["RemoveAttribsOnDeath"] <- vitems_default_RemoveAttribsOnDeath;
+    playerTracker[playerID]["metaAttribs"] <- {};
+    playerTracker[playerID]["metaAttribs"]["RemoveAttribsOnDeath"] <- vitems_default_RemoveAttribsOnDeath
 }
 ```
