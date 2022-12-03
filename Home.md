@@ -20,6 +20,8 @@ We Hope It Helps!
   + Empties all attribute tables for `playerTracker[playerID]`.
 * ### [removePlayerWeaponAttribute(playerID, weaponID, attribID)](removePlayerWeaponAttribute)
   + Removes an attribute from the weapon in `playerTracker`. Does not remove it from the entity. Should not need to be called in regular usage.
+* ### [removePlayerAttribute(player, weaponID, attribID)](removePlayerAttribute)
+  + Removes an attribute from both the weapon entity and cache. Shound **NEVER** be used for removing meta attributes. 
 * ### [setPlayerWeaponMetaAttribute(playerID, weaponID, metaKey, metaVal)](setPlayerWeaponMetaAttribute)
   + Sets a meta attribute under a weapon/body 
 * ### [setPlayerMetaAttribute(playerID, metaKey, metaVal)](setPlayerMetaAttribute)
