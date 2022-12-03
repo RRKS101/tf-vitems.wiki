@@ -27,6 +27,7 @@ function applyPlayerAttributes(player)
                 {
                     foreach (attrib,val in playerAttribs[weapon.GetScriptId()]) 
                     {
+                        if(attrib == "metaAttribs") continue;
                         local attribName = convertIDToName(attrib);
                         if (attribName != null)
                         {
@@ -43,6 +44,7 @@ function applyPlayerAttributes(player)
     // Add Player Attributes
     foreach (attrib,val in playerAttribs[playerID]) 
     {
+        if(attrib == "metaAttribs") continue;
         local attribName = convertIDToName(attrib);
         if (attribName != null)
         {
