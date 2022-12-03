@@ -20,6 +20,8 @@ We Hope It Helps!
   + Empties all attribute tables for `playerTracker[playerID]`.
 * ### [setPlayerWeaponMetaAttribute(playerID, weaponID, metaKey, metaVal)](setPlayerWeaponMetaAttribute)
   + Sets a meta attribute under a weapon/body 
+* ### [setPlayerMetaAttribute(playerID, metaKey, metaVal)](setPlayerMetaAttribute)
+  + Sets a meta attribute under a player
 
 * ### [getPlayerAttributes(playerID)](getPlayerAttributes)
   + Returns a reference to `playerTracker[playerID]`
