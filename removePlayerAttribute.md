@@ -1,5 +1,9 @@
 This function is similar to [`removePlayerWeaponAttribute`](removePlayerWeaponAttribute), however it will also remove the specified attribute from the weapon entity as well as the cache and is **STRONGLY** recommended over it unless you know what you are doing. 
 
+**YOU SHOULD NEVER USE THIS FUNCTION** to remove meta attributes, use [`removePlayerWeaponAttribute`](removePlayerWeaponAttribute) for that purpose. 
+
+The function takes a `player` entity reference/instance, a `weaponID` and an `attribID`. The attribID is a numerical ID that can be determined [here](https://wiki.teamfortress.com/wiki/List_of_item_attributes).
+
 ### Implementation
 ```Squirrel
 function removePlayerAttribute(player, weaponID, attribID)
