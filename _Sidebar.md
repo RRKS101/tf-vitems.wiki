@@ -8,12 +8,14 @@
 
 * #### [setPlayerWeaponAttribute(playerID, weaponID, attribID, attribVal)](setPlayerWeaponAttribute)
 * #### [resetPlayerAttributes(playerID)](resetPlayerAttributes)
-* #### [setPlayerWeaponMetaAttribute](setPlayerWeaponMetaAttribute)
-* #### [setPlayerMetaAttribute](setPlayerMetaAttribute)
+* #### [setPlayerWeaponMetaAttribute(playerID, weaponID, metaKey, metaValue)](setPlayerWeaponMetaAttribute)
+* #### [setPlayerMetaAttribute(playerID, metaKey, metaValue)](setPlayerMetaAttribute)
 
 * #### [getPlayerAttributes(playerID)](getPlayerAttributes)
 * #### [getPlayerWeaponAttributes(playerID, weaponID)](getPlayerWeaponAttributes)
 * #### [getPlayerWeaponAttribute(playerID, weaponID, attribID)](getPlayerWeaponAttribute)
+* #### [getPlayerWeaponMetaAttribute(playerID, weaponID, metaKey)](getPlayerWeaponMetaAttribute)
+* #### [getPlayerMetaAttribute(playerID, metaKey)](getPlayerMetaAttribute)
 
 * #### [applyPlayerAttributes(player)](applyPlayerAttributes)
 * #### [removeAllAttributes(player)](removeAllAttributes)
