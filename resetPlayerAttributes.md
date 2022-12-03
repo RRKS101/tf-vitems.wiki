@@ -8,11 +8,12 @@ This function will remove all weapon attributes from the cache by emptying all w
 ```Squirrel
 function resetPlayerAttributes(playerID)
 {
-    if(!(playerID in playerTracker)) return null;
+    if(!(playerID in playerTracker)) return false;
     foreach(k,item in playerTracker[playerID])
     {
-        if(k == "RemoveAttribsOnDeath") continue;
+        if(k == "metaAttribs") continue;
         playerTracker[playerID][k] <- {};
     }
+    return true;
 }
 ```
