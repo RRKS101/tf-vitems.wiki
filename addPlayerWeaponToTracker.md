@@ -7,5 +7,6 @@ function addPlayerWeaponToTracker(playerID, weaponID)
 {
     if(!(playerID in playerTracker)) addPlayerToTracker(playerID);
     playerTracker[playerID][weaponID] <- {};
+    playerTracker[playerID][weaponID]["metaAttribs"] <- {};
 }
 ```
