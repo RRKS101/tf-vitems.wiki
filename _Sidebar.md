@@ -9,6 +9,7 @@
 * #### [setPlayerWeaponAttribute(playerID, weaponID, attribID, attribVal)](setPlayerWeaponAttribute)
 * #### [resetPlayerAttributes(playerID)](resetPlayerAttributes)
 * #### [setPlayerWeaponMetaAttribute](setPlayerWeaponMetaAttribute)
+* #### [setPlayerMetaAttribute](setPlayerMetaAttribute)
 
 * #### [getPlayerAttributes(playerID)](getPlayerAttributes)
 * #### [getPlayerWeaponAttributes(playerID, weaponID)](getPlayerWeaponAttributes)
