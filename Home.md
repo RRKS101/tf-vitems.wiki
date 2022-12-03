@@ -29,6 +29,10 @@ We Hope It Helps!
   + Returns a reference to `playerTracker[playerID][weaponID]`
 * ### [getPlayerWeaponAttribute(playerID, weaponID, attribID)](getPlayerWeaponAttribute)
   + Returns the value at `playerTracker[playerID][weaponID][attribID]`
+* ### [getPlayerWeaponMetaAttribute(playerID, weaponID, metaKey)](getPlayerWeaponMetaAttribute)
+  + Returns the desired meta attribute value under the weapon or null if the entry is not present
+* ### [getPlayerMetaAttribute(playerID, metaKey)](getPlayerMetaAttribute)
+  + Returns the desired meta attribute value under the player or null if the entry is not present
 
 * ### [applyPlayerAttributes(player)](applyPlayerAttributes)
   + Applies the current attributes in `playerTracker[getPlayerID(player)]` to provided `player` reference/instance
