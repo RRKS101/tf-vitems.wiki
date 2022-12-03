@@ -28,6 +28,7 @@ function removeAllAttributes(player)
                 {
                     foreach (attrib,val in playerAttribs[weapon.GetScriptId()]) 
                     {
+                        if(attrib == "metaAttribs") continue;
                         local attribName = convertIDToName(attrib);
                         if (attribName != null)
                         {
@@ -44,6 +45,7 @@ function removeAllAttributes(player)
     // Remove Player Attributes
     foreach (attrib,val in playerAttribs[playerID]) 
     {
+        if(attribID == "metaAttribs") continue;
         local attribName = convertIDToName(attrib);
         if (attribName != null)
         {
